@@ -1,2 +1,2 @@
-# ProjectRepositoryTemplate
-This is a template for all the KG projects repository. In general the structure of this repository has to be applied to every iTelos project.
+# Trentino Cheese and Territories
+GitHub directory for KG Project - Trentino Cheese and Territories (Alessandro Luzzani, 267645). The lastest version of the report can be found in Documentation folder.
